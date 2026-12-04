@@ -1,18 +1,198 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>  
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amadeus Inaboya</title>
+
+<html>
+<head>
+
+    <title> My Image Creation</title>
+
+<style>
+  html {
+    scroll-behaviour: smooth;
+  }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    width: px;
+}
+
+
+  #About-Us {
+    padding: 50px;
+  }
+
+  #Contact-Us {
+    padding: 50px;
+  }
+
+  #Services-Products {
+    padding: 50px;
+  }
+
+</style>
+
+
 </head>
 <body>
-    <h2>My Website Heading</h2>
-    <p>My first paragraph</p>
-    <p>My first paragraph</p>
-    <ul>    
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+<h1 align="center">MY COMPUTER SCIENCE COS 101 ASSIGNMENT</h1>
+<h1 align="center">INABOYA AMADEUS</h1>
+<h1 align="center">26/1518</h1>
+
+
+
+    <link rel="icon" type="image/jpg" href="Screenshot.jpg">
+
+
+    <img src="kenshi.jpg" width="500" length="200" />
+
+    <audio controls loop>
+      <source src="Queen_Bee.mp3">
+    </audio>
+
+    <video controls loop src="you_can.mp4" width="500"></video>
+  <br><br>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#About-Us" title="Goes to About Us">About Us</a></li>
+        <li><a href="#Contact-Us" title="Goes to Contact Us">Contact Us</a></li>
+        <li><a href="#Services-Products" title="Goes to Services-Products">Services-Products</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+  <!-- TABLES -->
+
+  <h2 align="center">COS 107 Group 7 Members</h2>
+  <br>
+
+  <table align="center" border="1">
+  	<tr align="center">
+  		<th>S/N</th>
+  		<th width="300">Name</th>
+  		<th width="100">Matric Number</th>
+  		<th width="200">Department</th>
+	</tr>
+  	<tr align="center">
+  		<td>1</td><td>ILOH Chikanyima Favour</td><td>26/0516</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>2</td><td>ILOKANUNO Adaeze Whitney</td><td>26/0079</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>3</td><td>ILOCHI Amarachi Onyinyechi</td><td>26/0521</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>4</td><td>IKEM Juliet Nneoma</td><td>26/2165</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>5</td><td>IKEDIASHI Somtochukwu Patrick</td><td>26/1173</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>6</td><td>IKWUWA Emmanuel Tochukwu</td><td>26/1369</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>7</td><td>INABOYA Gedrick Egieyo Jr.</td><td>26/1547</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>8</td><td>INABOYA Amadeus Oshioriamhe</td><td>26/1518</td><td>Computer Science Group B</td>
+  	</tr>
+  	<tr align="center">
+  		<td>9</td><td>IYANDA Adundamola Waheedat</td><td>26/0254</td><td>Computer Science Group B</td>
+  	</tr>
+
+  </table>
+  <br><br><br><br><br>
+
+
+  <!-- FORMS -->
+
+  <h2 align="center">Commonly Used Form Elements</h2>
+
+  <form align="center">
+  	<label for="username">Username:</label>
+  	<input type="text" id="username" placeholder="amadeus_o" minlength="6" Maxlength="15" required><br>
+  <br>
+  	<label for="password">Password:</label>
+  	<input type="password" id="password" minlength="6" maxlength="15" required><br>
+  <br>
+  	<label for="email">Email:</label>
+  	<input type="email" id="email" placeholder="amadeus321@gmail.com" required><br>
+  <br>
+  	<label for="phone">Phone #:</label>
+  	<input type="tel" id="phone" placeholder="234-123-4567"><br>
+  <br>
+  	<label for="bday">Birthdate:</label>
+  	<input type="date" id="bday"><br>
+  <br>
+  	<label for="quantity">Quantity:</label>
+  	<input type="number" id="quantity" min="0" max="99" value="1"><br>
+  <br>
+  	<label for="title">Title:</label>
+
+  	<label for="student">Student</label>
+  	<input type="radio" id="student" value="student" name="title">
+  	<label for="staff">Staff</label>
+  	<input type="radio" id="staff" value="staff" name="title">
+  	<label for="visitor">Visitors</label>
+  	<input type="radio" id="visitor" value="visitor" name="title"><br>
+  <br>
+  	<label for="payment">Payment:</label>
+  	<select id="payment">
+  		<option value="Beans">Beans</option>
+  		<option value="Bread">Bread</option>
+  		<option value="Rice and Stew">Rice and Stew</option>
+  		<option value="Jollof Rice">Jollof RIce</option>
+  	</select><br>
+  <br>
+  	<label for="subscribe">Subscribe:</label>
+  	<input type="checkbox" id="subscribe"><br>
+  <br>
+  	<label for="comment">Comment:</label>
+  	<textarea id="comment" rows="3" cols="25"></textarea>
+  <br>
+  	<input type="reset"><br>
+  	<input type="submit">
+  	
+  </form>
+
+<!-- HTML ENTITIES -->
+<p>This is an &lt;img /&gt; element</p>
+<P>Less than = &lt; &#60;</p>
+<P>Copyright = &copy;</p>
+
+
+ 
+
+
+  <footer>
+  <!-- Sections -->
+
+    <section id="About-Us">
+      <h1>About Us</h1>
+      <p>Welcome to our website. </p>
+    </section>
+
+    <section id="Contact-Us">
+      <h1>Our Contact</h1>
+      <p>Contact Us Using Our Email or Phone Number.</p>
+      <li>amadeusinaboya@gmail.com</li>
+      <li>08.......31/07......54</li>
+    </section>
+
+    <section id="Services-Products">
+      <h1>Our Services</h1>
+      <p>We Provide the Latest Services and Everything is ready to Buy.</p>
+    </section>
+
+  </main>
+
+
+
+  </footer>
 </body>
 </html>
